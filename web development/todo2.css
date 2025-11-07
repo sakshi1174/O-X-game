@@ -1,0 +1,64 @@
+*{
+   background-color:rgb(109, 3, 109);
+}
+#main{
+   background-color:black;
+    margin-left:50px;
+    padding:2%;
+    display:block;
+    height:25vw;
+    width:25vw;
+    margin-left:35vw;
+    margin-top:2vw;
+    box-shadow:0 0 25px whitesmoke;
+
+}
+#taskbar{
+    border: solid 2px black;
+    background-color: rgb(245, 188, 83);
+    margin-right:20%;
+    height: 25px;
+    width:20vw;
+    
+    
+}
+button{
+     position:relative;
+     left:85%;
+     bottom:28px;
+    height: 28px;
+    width:5vw;
+    
+}
+h1{
+    color:black;
+    text-align: center;
+    display:inline-flex;
+    box-shadow:0 0 25px rgb(250, 163, 2);
+    margin-left:45%;
+
+}
+h2{
+    background-color: rgb(245, 202, 122);
+    color:black;
+    text-align: center;
+}
+li{
+
+    color:white;
+    list-style-type:decimal;
+    display:grid;
+     width:10px;
+
+    flex-wrap: wrap;
+    row-gap:10px;
+    
+}
+
+
+
+
+
+
+
+

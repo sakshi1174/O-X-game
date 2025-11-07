@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>calculator</title>
+    <link rel="stylesheet" href="cal.css">
+</head>
+<body>
+    <div class="heading">
+        <h1>calculator</h1>
+        <input id="unique" type="text" readonly>
+        <p id="result"></p>
+      <div class="plate">
+        <table>
+            <tr>
+                <td><button onclick="addnum(1)">1</button></td>
+                <td><button onclick="addnum(2)">2</button></td>
+                <td><button onclick="addnum(3)">3</button></td>
+                <td><button onclick="addnum(4)">4</button></td>
+            </tr>
+            <tr>
+                <td><button onclick="addnum(5)">5</button></td>
+                <td><button onclick="addnum(6)">6</button></td>
+                <td><button onclick="addnum(7)">7</button></td>
+                <td><button onclick="addnum(8)">8</button></td>
+            </tr>
+            <tr>
+                <td><button onclick="addnum(9)">9</button></td>
+                <td><button onclick="addnum(0)">0</button></td>
+                <td><button onclick="clrsc()">clr</button></td>
+                 <td><button onclick="calculate()" class="math" id="equal">=</button></td>
+            </tr>
+             <tr>
+               
+                 <td><button onclick="addnum('.')" class="math">.</button></td>
+                <td><button onclick="addnum('+')" class="math">+</button></td>
+                <td><button onclick="addnum('-')" class="math">-</button></td>
+                <td><button onclick="addnum('*')" class="math">*</button></td>
+            </tr>
+        </table>
+      </div>
+    </div>
+    
+</body>
+<script src="cal.js"></script>
+</html>

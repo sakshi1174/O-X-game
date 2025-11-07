@@ -1,0 +1,41 @@
+*{
+    margin:0%;
+    padding:0%;
+}
+.main{
+    border:4px black solid;
+    margin:5vh;
+    width:40rem;
+    margin-left:25rem;
+    margin-top:10rem;
+    background-color:yellow;
+    
+    
+}
+#search{
+    border:2px black solid;
+    margin-top:1rem;
+    margin-left:15rem;
+    text-align: center;  
+}
+#tasklist{
+    border:2px black solid;
+    width:20rem;
+    margin-top:2rem;
+    margin-left:10rem;
+}
+#tasklist li{
+    border:1px solid black;
+    padding:0.5rem;
+    margin-bottom: 0.5rem;
+    border-radius:5px ;
+}
+ul{
+   color:black;
+   width:auto;
+   background-color:white;   
+   margin-left:1rem;
+   margin-right:1rem;
+   margin-top:0.5rem;
+   list-style: none;
+}

@@ -1,0 +1,29 @@
+body{
+    margin: auto;
+    text-align: center;
+}
+table{
+     margin: auto;
+    text-align: center;
+    
+}
+input{
+    padding: 10px 28px;
+    font-size:20px;
+}
+p{
+    text-decoration-thickness: 50px;
+}
+button{
+    text-size-adjust:200px;
+    background-color: rgba(42, 10, 130, 0.549);
+    padding: 20px 24px;
+      font-size:20px;
+      color: white;
+}
+.math{
+     font-size:20px;
+}
+#equal{
+    background-color: #ff7300;
+}

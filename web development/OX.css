@@ -1,0 +1,43 @@
+*{
+  background-color: black;
+}
+#imp{
+  display: flex;
+  justify-content: center;
+  
+}
+.main{
+  display: grid;
+  grid-template-columns:60px 60px 60px;
+  grid-gap: 2px;
+  box-shadow:20px rgba(222, 74, 10, 0.843);
+  
+}
+h2{
+  color:azure;
+}
+.box{
+height: 60px;
+  width: 60px;
+background-color:rgb(137, 179, 193);
+text-align: center;
+text-wrap:none;
+ box-shadow: 0 0 20px red;
+ font-size: 30px;
+ color: rgb(252, 8, 8);
+}    
+
+
+#r{
+text-align:center;
+margin-top: 20px;
+background-color: #fffc7f;
+box-shadow: 0 0 20px red;
+margin-left:65px;
+}
+
+h1{
+  color:white;
+}
+
+

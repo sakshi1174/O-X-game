@@ -1,0 +1,30 @@
+*{
+    margin:auto;
+    background-color: #036953;
+}
+#dash{
+    background-color: rgb(193, 227, 73);
+    color:rgb(141, 1, 1);
+    box-shadow: #faf9a7 2px 2px 4px 4px;
+    height:50px;
+    width: 50px;
+    display: flex;
+    align-items: center;
+    margin-top:50px;
+
+}    
+h1{
+    text-align: center;
+}
+#jokediv{
+      display: flex;
+      align-items: center;
+    margin-top:20px;
+     color:whitesmoke;
+    margin-left:0%;
+    font-size: large;
+    padding:70px;
+    box-shadow: #faf9a7 2px 2px 4px 4px;
+    width:auto;
+    height:20px;
+}
